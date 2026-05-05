@@ -1,5 +1,23 @@
-node_modules/
-.env
-dist/
-.DS_Store
+# Logs
+logs
 *.log
+npm-debug.log*
+
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Env
+.env
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
